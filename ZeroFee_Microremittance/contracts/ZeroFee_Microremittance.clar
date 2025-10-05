@@ -417,7 +417,6 @@
     (ok (var-get protocol-active))
   )
 )
-
 ;; Initialize contract with default currency pools
 (define-private (initialize-default-pools)
   (begin
