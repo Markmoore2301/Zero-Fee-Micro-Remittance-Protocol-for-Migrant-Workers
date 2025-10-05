@@ -160,7 +160,6 @@
 )
 
 ;; Public functions
-
 ;; Register as a verified worker
 (define-public (register-worker (country-code (string-ascii 2)))
   (let
