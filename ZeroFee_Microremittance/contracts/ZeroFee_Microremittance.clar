@@ -188,7 +188,6 @@
     (ok true)
   )
 )
-
 ;; Register a recipient (family member)
 (define-public (register-recipient (recipient principal) (country-code (string-ascii 2)))
   (let
