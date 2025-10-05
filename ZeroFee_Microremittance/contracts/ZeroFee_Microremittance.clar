@@ -269,7 +269,6 @@
     (ok request-id)
   )
 )
-
 ;; Process remittance (send to recipient)
 (define-public (process-remittance (sender principal) (request-id uint))
   (let
