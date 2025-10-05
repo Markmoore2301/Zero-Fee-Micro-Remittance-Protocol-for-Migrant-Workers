@@ -315,7 +315,6 @@
     (ok true)
   )
 )
-
 ;; Process entire batch
 (define-public (process-batch (batch-id uint))
   (let
