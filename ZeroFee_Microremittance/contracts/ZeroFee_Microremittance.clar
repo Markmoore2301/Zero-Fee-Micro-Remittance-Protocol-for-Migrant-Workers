@@ -85,7 +85,6 @@
     liquidity-providers: uint
   }
 )
-
 ;; Liquidity Provider Positions
 (define-map liquidity-positions
   {provider: principal, currency: (string-ascii 3)}
