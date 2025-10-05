@@ -209,7 +209,6 @@
     (ok true)
   )
 )
-
 ;; Create a remittance request
 (define-public (create-remittance (recipient principal) (amount uint) (currency-code (string-ascii 3)))
   (let
