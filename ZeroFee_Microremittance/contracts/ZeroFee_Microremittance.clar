@@ -337,7 +337,6 @@
     (ok true)
   )
 )
-
 ;; Initialize currency pool
 (define-public (initialize-currency-pool (currency (string-ascii 3)) (initial-rate uint))
   (begin
