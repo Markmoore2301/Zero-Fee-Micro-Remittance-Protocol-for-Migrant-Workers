@@ -94,7 +94,6 @@
     deposit-time: uint
   }
 )
-
 ;; Worker Performance Tracking
 (define-map worker-stats
   principal
