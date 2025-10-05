@@ -393,7 +393,6 @@
     (ok true)
   )
 )
-
 ;; Update exchange rate (governance function)
 (define-public (update-exchange-rate (currency (string-ascii 3)) (new-rate uint))
   (let
