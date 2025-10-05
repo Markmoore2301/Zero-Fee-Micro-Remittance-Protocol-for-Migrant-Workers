@@ -48,7 +48,6 @@
     registration-time: uint
   }
 )
-
 ;; Remittance Requests (pending in batch)
 (define-map remittance-requests
   {sender: principal, request-id: uint}
