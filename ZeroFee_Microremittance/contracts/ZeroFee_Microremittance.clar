@@ -38,7 +38,6 @@
     reputation-score: uint
   }
 )
-
 ;; Recipient Registry
 (define-map registered-recipients
   principal
